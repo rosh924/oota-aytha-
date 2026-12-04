@@ -1,0 +1,14 @@
+# Windows Smart App Control (enforce mode) blocks native .pyd/.dll files that are too new to
+# have built reputation ("An Application Control policy has blocked this file").
+# Pin transitive native wheels to established releases. Not needed on Linux / Docker / Colab.
+#   python -m pip install -r requirements.txt -c constraints-windows.txt
+grpcio==1.74.0
+pydantic-core==2.41.5
+uuid_utils==0.14.0    # 0.20 blocked; langchain-core needs >=0.12
+# Versions proven loadable in DocMind on this machine (OCR / optional extras)
+pandas==2.3.3
+pyarrow==21.0.0
+markupsafe==3.0.2
+pyyaml==6.0.2
+torch==2.9.1
+torchvision==0.24.1

@@ -1,0 +1,7 @@
+Timestamp,Name of the place,Type of place,Area / locality,"Location (lat, lon or Google Maps link)",Price per meal (₹),Monthly plan price (₹),Opening time,Closing time,Diet options,Menu photo,Your review,Overall rating
+11/20/2026 13:05:11,Test Udupi Darshini,Restaurant / Darshini,S.G. Palya,"12.9331, 77.6102",₹60-120,,7:00 AM,10:30 PM,"Pure veg only, Jain options",https://drive.google.com/open?id=abc,"Clean place, filter coffee is great and dosa is crispy.",5
+11/21/2026 19:40:00,Test Night Mess,Mess,Adugodi,"https://www.google.com/maps/@12.9421,77.6071,17z",Rs. 70,3200,7:30 PM,12:30 AM,"Non-veg, Egg",,"Cheap mess but the kitchen is dirty, saw a cockroach.",2
+11/22/2026 09:12:45,Test Udupi Darshini,Restaurant,S.G. Palya,,₹80,,,,,,"Jain dosa without onion garlic available on request. Fast service.",4
+11/22/2026 10:00:00,,Mess,Tavarekere,,₹50,,,,Veg,,"No name given so this row should be rejected.",3
+11/23/2026 12:00:00,Test Address Tiffin,Tiffin service,BTM 1st Stage,"14, 3rd Cross, BTM 1st Stage",₹90,4100,12:00 PM,2:00 PM,Veg,,Homely tiffin delivered on time.,
+11/23/2026 12:30:00,Bad Type Place,Food truck,Koramangala 1st Block,"12.93, 77.62",₹100,,,,Veg,,Nice rolls.,4

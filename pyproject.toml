@@ -1,0 +1,9 @@
+[project]
+name = "food-finder"
+version = "0.1.0"
+description = "Campus Food & Mess Finder - agentic RAG assistant for university students"
+requires-python = ">=3.11,<3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["ollama: needs a running Ollama server (skipped otherwise)"]

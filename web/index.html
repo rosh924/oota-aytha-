@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oota Aytha? · Food near S.G. Palya for CHRIST students</title>
+  <meta name="description" content="Oota Aytha? finds food places, messes and tiffins near S.G. Palya for CHRIST University students, with cited student reviews.">
+  <meta name="theme-color" content="#F2A33A">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23C9CFD6'/%3E%3Ccircle cx='32' cy='32' r='25' fill='%23E9ECEF'/%3E%3Ccircle cx='22' cy='24' r='7' fill='%23F2B233'/%3E%3Ccircle cx='42' cy='24' r='7' fill='%23C8412B'/%3E%3Ccircle cx='32' cy='42' r='8' fill='%232F7D3A'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Montserrat:wght@600;700;800;900&family=Poppins:wght@400;500;600&family=Baloo+Tamma+2:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" data-view="ask" aria-label="Oota Aytha? home">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true">
+        <circle cx="32" cy="32" r="30" fill="#C9CFD6"/>
+        <circle cx="32" cy="32" r="25.5" fill="#EEF0F2"/>
+        <circle cx="21" cy="23" r="7.5" fill="#F2B233" stroke="#B8BEC6" stroke-width="1.5"/>
+        <circle cx="43" cy="23" r="7.5" fill="#C8412B" stroke="#B8BEC6" stroke-width="1.5"/>
+        <circle cx="43" cy="42" r="7.5" fill="#2F7D3A" stroke="#B8BEC6" stroke-width="1.5"/>
+        <ellipse cx="22" cy="42" rx="9" ry="8" fill="#E9C78E"/>
+        <circle cx="19" cy="40" r="1.2" fill="#C49A5A"/><circle cx="24" cy="44" r="1.2" fill="#C49A5A"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name"><span class="script">Oota</span> Aytha?</span>
+        <span class="brand-sub"><span lang="kn" class="kn">ಊಟ ಆಯ್ತಾ?</span> · S.G. Palya · CHRIST students</span>
+      </span>
+    </a>
+    <nav class="tabs" role="tablist" aria-label="Sections">
+      <button class="tab active" role="tab" data-view="ask" aria-selected="true"><span aria-hidden="true">🍛</span> Ask</button>
+      <button class="tab" role="tab" data-view="explore" aria-selected="false"><span aria-hidden="true">🗺️</span> Explore</button>
+      <button class="tab" role="tab" data-view="plate" aria-selected="false"><span aria-hidden="true">♥</span> My plate <span class="count" id="plate-count" hidden>0</span></button>
+    </nav>
+    <div class="top-right">
+      <span class="status" id="status" title="Checking the kitchen...">
+        <span class="dot"></span><span id="status-text">Warming up...</span>
+      </span>
+      <div class="user">
+        <button class="user-btn" id="user-btn" aria-haspopup="dialog" aria-expanded="false">
+          <span class="avatar" id="user-avatar">D</span><span id="user-label">demo</span>
+        </button>
+        <div class="popover user-pop" id="user-pop" hidden>
+          <label class="field">
+            <span>Your name here</span>
+            <input id="user-input" maxlength="40" autocomplete="off" spellcheck="false">
+          </label>
+          <p class="hint">I remember your diet and what matters to you, per name.</p>
+          <div id="profile-view" class="profile-view"></div>
+          <div class="row-end">
+            <button class="btn ghost small" id="profile-reset">Forget me</button>
+            <button class="btn small" id="user-save">Switch</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="demo-banner" role="note">
+    📍 <strong>Real places</strong> from OpenStreetMap. Most don't list prices or timings yet, so I say
+    "not known" instead of guessing.
+  </div>
+
+  <main>
+    <!-- ================= ASK ================= -->
+    <section class="view active" id="view-ask" role="tabpanel">
+      <div class="ask-layout">
+        <div class="thread-col">
+          <div class="thread" id="thread" aria-live="polite">
+            <div class="hero" id="hero">
+              <div class="poster">
+                <div class="poster-art" aria-hidden="true">
+                  <span class="spice sp1">🌶️</span><span class="spice sp2">🧄</span><span class="spice sp3">🍋</span>
+                  <span class="spice sp4">🌿</span><span class="spice sp5">⭐</span>
+                  <div class="plate">
+                    <span class="steam s1"></span><span class="steam s2"></span><span class="steam s3"></span>
+                    <span class="plate-food">🍛</span>
+                  </div>
+                  <span class="katori-dish">🥣</span>
+                </div>
+                <div class="poster-copy">
+                  <div class="price-badge" aria-label="Real places within a 1 km walk">
+                    <small>WITHIN 1 KM</small><b id="hero-min">0</b><em>real places</em>
+                  </div>
+                  <span class="script"><span class="sparkle" aria-hidden="true">✦</span> Hungry near S.G. Palya? <span class="sparkle" aria-hidden="true" style="animation-delay:1.2s">✦</span></span>
+                  <h1>Oota Aytha?</h1>
+                  <div class="rating-line"><span class="stars" aria-hidden="true">★★★★★</span>
+                    <b id="hero-count">0</b> real kitchens · <u>nothing guessed</u></div>
+                  <div class="quote-card">
+                    <b>HOW IT WORKS –</b>
+                    <p>Tell me what you feel like eating, your diet and timing. Places are real (OpenStreetMap);
+                      if a price or timing isn't known yet I say so instead of guessing, and every claim links to its source.
+                      <span lang="kn" class="kn">ಊಟ ಆಯ್ತಾ?</span> means "have you eaten?"</p>
+                  </div>
+                  <div class="hero-btns">
+                    <button class="btn mustard" type="button" id="hero-build">Build my plate</button>
+                    <button class="btn outline" type="button" data-view="explore">Explore more</button>
+                  </div>
+                </div>
+              </div>
+              <div class="wave" aria-hidden="true"></div>
+              <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>🍛 Thali</span><span class="dot">✦</span><span>🥞 Masala dosa</span><span class="dot">✦</span><span>☕ Filter coffee</span><span class="dot">✦</span><span>🍗 Biryani</span><span class="dot">✦</span><span>🥟 Momos</span><span class="dot">✦</span><span>🌯 Kathi rolls</span><span class="dot">✦</span><span>🍚 Curd rice</span><span class="dot">✦</span><span>🫓 Parotta</span><span class="dot">✦</span><span>🥥 Coconut chutney</span><span class="dot">✦</span><span>🍮 Payasam</span><span class="dot">✦</span><span>🍛 Thali</span><span class="dot">✦</span><span>🥞 Masala dosa</span><span class="dot">✦</span><span>☕ Filter coffee</span><span class="dot">✦</span><span>🍗 Biryani</span><span class="dot">✦</span><span>🥟 Momos</span><span class="dot">✦</span><span>🌯 Kathi rolls</span><span class="dot">✦</span><span>🍚 Curd rice</span><span class="dot">✦</span><span>🫓 Parotta</span><span class="dot">✦</span><span>🥥 Coconut chutney</span><span class="dot">✦</span><span>🍮 Payasam</span><span class="dot">✦</span></div></div>
+              <div class="cravings-head">
+                <h2><span class="script">✦ Popular near campus</span>Cravings</h2>
+                <button class="link-btn" type="button" data-view="explore">view all</button>
+              </div>
+              <div class="chips-row" id="craving-chips"></div>
+              <button class="promo" type="button" id="promo">
+                <span class="promo-text"><b>Up late studying?</b><small>Kitchens open after 11 pm →</small></span>
+              </button>
+              <div class="cravings" id="cravings"></div>
+            </div>
+          </div>
+          <div class="builder" id="builder" hidden>
+            <div class="builder-head">
+              <h3>🍽️ Build your plate</h3>
+              <button class="icon-btn" type="button" id="builder-close" aria-label="Close builder">×</button>
+            </div>
+            <div class="builder-grid">
+              <div class="b-row"><span class="b-label">I eat</span><div class="pills" id="b-diet"></div></div>
+              <div class="b-row"><span class="b-label">When</span><div class="pills" id="b-when"></div></div>
+              <div class="b-row"><span class="b-label">Budget</span>
+                <div class="budget">
+                  <input type="range" id="b-budget" min="40" max="310" step="10" value="310" aria-label="Budget per meal">
+                  <output id="b-budget-out" class="price-tag">No limit</output>
+                </div>
+              </div>
+              <div class="b-row"><span class="b-label">Matters</span><div class="pills" id="b-matters"></div></div>
+              <div class="b-row"><span class="b-label">Also</span><div class="pills" id="b-extras"></div></div>
+            </div>
+            <p class="hint">Tap to build. Heads-up: most real places have no price yet, so a budget hides them (I never guess a price).</p>
+          </div>
+
+          <form class="composer" id="composer">
+            <button class="icon-btn plate-btn" type="button" id="builder-toggle" title="Build your plate" aria-label="Build your plate" aria-expanded="false">🍽️</button>
+            <textarea id="message" rows="1" maxlength="1000"
+              placeholder="What are you craving? e.g. biryani near S.G. Palya"></textarea>
+            <button class="btn send" id="send" type="submit" aria-label="Serve it">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </form>
+          <p class="composer-hint">Enter to send · Shift+Enter for a new line · 🍽️ to build your plate · answers take ~15–25 s on a local model</p>
+        </div>
+
+        <aside class="side-col">
+          <div class="card map-card">
+            <div class="map" id="ask-map" aria-label="Map of recommended places"></div>
+            <div class="legend">
+              <span><i class="pin food"></i>Eat out</span>
+              <span><i class="pin mess"></i>Mess / tiffin</span>
+              <span>🎓 CHRIST</span>
+              <label class="ring-toggle"><input type="checkbox" class="rings-toggle" data-map="ask-map" checked> Walking rings</label>
+            </div>
+          </div>
+          <div class="card steps-card">
+            <div class="card-head">
+              <h3>👩‍🍳 In the kitchen</h3>
+              <span class="muted small" id="steps-meta"></span>
+            </div>
+            <ol class="steps" id="steps"><li class="muted small">Every step I take shows up here, live.</li></ol>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= EXPLORE ================= -->
+    <section class="view" id="view-explore" role="tabpanel" hidden>
+      <div class="explore-layout">
+        <form class="card filters" id="filters">
+          <h2>Your rules</h2>
+          <p class="hint">Hard rules, checked in code: a place either passes or is hidden.</p>
+          <div class="field"><span>I eat</span><div class="pills" id="f-diet"></div></div>
+          <div class="two">
+            <label class="field"><span>Max ₹ per meal</span><input name="budget_per_meal" type="number" min="1" step="1" placeholder="any"></label>
+            <label class="field"><span>Open at</span><input name="open_at" type="time"></label>
+          </div>
+          <div class="field"><span>Meal</span><div class="pills" id="f-meal"></div></div>
+          <div class="field"><span>Kind of place</span><div class="pills" id="f-type"></div></div>
+          <label class="field"><span>Within <output id="dist-out">2 km</output> of CHRIST</span>
+            <input name="max_distance_km" type="range" min="0.5" max="5" step="0.5" value="2">
+          </label>
+          <label class="check"><input type="checkbox" name="needs_monthly_plan">🍱 Has a monthly plan</label>
+          <label class="field" id="monthly-field" hidden><span>Max ₹ per month</span><input name="max_monthly_price" type="number" min="1000" step="100" placeholder="any"></label>
+          <div class="row-end">
+            <button class="btn ghost" type="reset">Reset</button>
+            <button class="btn accent" type="submit">Find food</button>
+          </div>
+        </form>
+        <div class="explore-results">
+          <div class="card map-card">
+            <div class="map tall" id="explore-map"></div>
+            <div class="legend">
+              <span><i class="pin food"></i>Eat out</span><span><i class="pin mess"></i>Mess / tiffin</span><span>🎓 CHRIST</span>
+              <label class="ring-toggle"><input type="checkbox" class="rings-toggle" data-map="explore-map" checked> Walking rings</label>
+            </div>
+          </div>
+          <div class="toolbar">
+            <div class="pills area-pills" id="area-pills" aria-label="Neighbourhood"></div>
+            <div class="toolbar-right">
+              <label class="switch"><input type="checkbox" id="open-now"><span>Open now</span></label>
+              <select id="sort" aria-label="Sort">
+                <option value="near">Nearest first</option>
+                <option value="cheap">Cheapest first</option>
+                <option value="open">Open now first</option>
+              </select>
+            </div>
+          </div>
+          <div id="explore-summary" class="explore-summary"></div>
+          <div id="explore-list" class="place-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MY PLATE ================= -->
+    <section class="view" id="view-plate" role="tabpanel" hidden>
+      <div class="plate-head">
+        <div>
+          <h2>♥ My plate</h2>
+          <p class="hint">Places you saved, side by side. Saved on this device only.</p>
+        </div>
+        <button class="btn ghost small" id="plate-clear" type="button">Clear plate</button>
+      </div>
+      <div id="plate-body"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>Oota Aytha? · made for CHRIST students around S.G. Palya</span>
+    <span>Places & map © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> · reviews from students · <a href="/docs" target="_blank" rel="noopener">API</a></span>
+  </footer>
+
+  <dialog class="place-dialog" id="place-dialog">
+    <div class="dialog-body" id="place-body"></div>
+    <form method="dialog"><button class="icon-btn close" aria-label="Close">×</button></form>
+  </dialog>
+
+  <div class="cite-pop" id="cite-pop" role="tooltip" hidden></div>
+  <div class="toast" id="toast" role="status" hidden></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="js/main.js" type="module"></script>
+</body>
+</html>

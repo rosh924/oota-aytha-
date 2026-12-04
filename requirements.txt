@@ -1,0 +1,19 @@
+# --- Phase 1: data layer ---
+pydantic>=2.10
+pydantic-settings>=2.6
+qdrant-client>=1.12
+httpx>=0.27
+# --- Phase 2: retrieval ---
+rank_bm25>=0.2.2
+# --- Phase 3: agent ---
+langgraph>=1.0
+# --- Phase 4: API + web UI (the UI is static HTML/JS served by FastAPI: no Node build) ---
+fastapi>=0.115
+uvicorn>=0.30
+python-multipart>=0.0.9
+# OCR is optional and heavy (torch): see requirements-ocr.txt
+# --- Phase 5: evaluation (LLM-judge metrics; eval/ragas_eval.py uses the ragas 0.4 classic API) ---
+ragas>=0.4.4,<0.5
+langchain-ollama>=1.2
+# --- dev ---
+pytest>=8.0

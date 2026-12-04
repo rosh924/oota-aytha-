@@ -1,0 +1,95 @@
+{
+ "queries": 30,
+ "errors": 0,
+ "places_shown": 121,
+ "violating_places": 0,
+ "violation_rate_pct": 0.0,
+ "queries_with_violation": 0,
+ "meal_time_mismatches": 8,
+ "p_at_3": 0.673,
+ "recall_at_3": 0.663,
+ "baseline_p_at_3": 0.712,
+ "tools_exact_raw_pct": 70.0,
+ "tools_exact_final_pct": 100.0,
+ "tools_jaccard_raw": 0.876,
+ "tools_jaccard_final": 1.0,
+ "parse_accuracy_pct": {
+  "diet": 100.0,
+  "budget_per_meal": 100.0,
+  "open_at": 100.0,
+  "monthly_plan": 100.0,
+  "max_monthly_price": 100.0
+ },
+ "refusal_accuracy_pct": 100.0,
+ "false_empty": 0,
+ "memory_accuracy_pct": 100.0,
+ "citation_validity_pct": 100.0,
+ "llm_notes_produced": 318,
+ "llm_notes_dropped_by_guard": 2,
+ "llm_raw_note_validity_pct": 99.4,
+ "fallback_places": 2,
+ "guard_retries": 0,
+ "self_correction_triggered": 0,
+ "self_correction_improved": 0,
+ "latency_p50_s": 13.9,
+ "latency_p95_s": 304.2,
+ "latency_max_s": 318.8,
+ "by_category": {
+  "simple": {
+   "n": 5,
+   "violating_places": 0,
+   "p_at_3": 0.533,
+   "baseline_p_at_3": 0.533,
+   "tools_exact_final": 100.0,
+   "latency_s": 13.746
+  },
+  "multi_part": {
+   "n": 5,
+   "violating_places": 0,
+   "p_at_3": 0.467,
+   "baseline_p_at_3": 0.467,
+   "tools_exact_final": 100.0,
+   "latency_s": 75.174
+  },
+  "diet_trap": {
+   "n": 5,
+   "violating_places": 0,
+   "p_at_3": 0.8,
+   "baseline_p_at_3": 0.933,
+   "tools_exact_final": 100.0,
+   "latency_s": 14.265
+  },
+  "late_night": {
+   "n": 3,
+   "violating_places": 0,
+   "p_at_3": 0.778,
+   "baseline_p_at_3": 0.778,
+   "tools_exact_final": 100.0,
+   "latency_s": 14.953
+  },
+  "impossible": {
+   "n": 4,
+   "violating_places": 0,
+   "p_at_3": null,
+   "baseline_p_at_3": null,
+   "tools_exact_final": 100.0,
+   "latency_s": 77.724
+  },
+  "mess_vs_out": {
+   "n": 4,
+   "violating_places": 0,
+   "p_at_3": 0.792,
+   "baseline_p_at_3": 0.792,
+   "tools_exact_final": 100.0,
+   "latency_s": 27.387
+  },
+  "memory": {
+   "n": 4,
+   "violating_places": 0,
+   "p_at_3": 0.75,
+   "baseline_p_at_3": 0.833,
+   "tools_exact_final": 100.0,
+   "latency_s": 14.166
+  }
+ }
+}

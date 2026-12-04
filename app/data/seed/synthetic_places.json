@@ -1,0 +1,4638 @@
+[
+ {
+  "name": "Shree Mahaveer Jain Bhojanalaya",
+  "type": "mess",
+  "area": "S.G. Palya",
+  "address": "35, 14th Cross, S.G. Palya, Bengaluru",
+  "lat": 12.933588,
+  "lon": 77.609149,
+  "price_per_meal_min": 70.0,
+  "price_per_meal_max": 90.0,
+  "diet_tags": [
+   "veg_only",
+   "jain_available",
+   "satvik"
+  ],
+  "contact_whatsapp": "+91-00000-00001",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:00",
+    "closes": "22:30",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg pulao",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg maggi",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Filter coffee",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Jain dal khichdi",
+    "price": 75.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain thali",
+    "price": 90.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain sandwich",
+    "price": 70.0,
+    "diet": "jain"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day (Jain)",
+    "meals_per_day": 2,
+    "monthly_price": 3600.0,
+    "diet": "jain"
+   },
+   {
+    "name": "3 meals/day (Jain)",
+    "meals_per_day": 3,
+    "monthly_price": 4800.0,
+    "diet": "jain"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Aunty is super friendly and remembers your order. Quantity is fine for one person, no refills though.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-08-27"
+   },
+   {
+    "doc_type": "review",
+    "text": "Fast service even during the lunch rush, staff are polite. Great value for money, cheap and filling.",
+    "rating": 5,
+    "author_kind": "senior",
+    "created_at": "2026-04-14"
+   },
+   {
+    "doc_type": "review",
+    "text": "Hygiene is okay for the price, tables could be cleaner. Aunty is super friendly and remembers your order.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-10-30"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Delicious Veg pulao, the sambar is the best around campus.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2026-09-11"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Great value for money, cheap and filling. Quantity is fine for one person, no refills though.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-03-11"
+   },
+   {
+    "doc_type": "review",
+    "text": "Kitchen is visible and spotless, they use RO filtered water. Quantity is fine for one person, no refills though. Service is a bit slow at peak hours but okay. Monthly plan is worth it if you eat both meals here regularly.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-09-21"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. The Jain thali tastes properly home-style, not oily at all. Kitchen is visible and spotless, they use RO filtered water. Great value for money, cheap and filling.",
+    "rating": 5,
+    "author_kind": "senior",
+    "created_at": "2026-01-12"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: ask for the student discount if you show your ID card.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "good",
+   "portion": "ok",
+   "value": "good",
+   "service": "good"
+  },
+  "_scenario": "valid_jain_dinner_mess"
+ },
+ {
+  "name": "Late Bite Dosa Camp",
+  "type": "restaurant",
+  "area": "Tavarekere",
+  "address": "64, 11th Cross, Tavarekere, Bengaluru",
+  "lat": 12.928948,
+  "lon": 77.6071,
+  "price_per_meal_min": 50.0,
+  "price_per_meal_max": 110.0,
+  "diet_tags": [
+   "veg_only",
+   "jain_available"
+  ],
+  "contact_whatsapp": "+91-00000-00002",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "18:00",
+    "closes": "01:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Curd rice",
+    "price": 55.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Idli vada",
+    "price": 50.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Rajma chawal",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Jain sandwich",
+    "price": 55.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain paneer roti",
+    "price": 110.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain thali",
+    "price": 105.0,
+    "diet": "jain"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Delicious Rajma chawal, the sambar is the best around campus. Very filling, one plate is enough for lunch and dinner skip, lol.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2025-08-23"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. The Curd rice tastes properly home-style, not oily at all. Aunty is super friendly and remembers your order. Kitchen is visible and spotless, they use RO filtered water.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-09-20"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Portion is generous, unlimited rice and refill of sambar. Kitchen is visible and spotless, they use RO filtered water. Jain food is available, just tell them at the counter. Strictly satvik preparation.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2026-07-12"
+   },
+   {
+    "doc_type": "review",
+    "text": "Flavour is on point, the Jain thali is fresh every time I go. Kitchen is visible and spotless, they use RO filtered water.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-06-15"
+   },
+   {
+    "doc_type": "review",
+    "text": "Fast service even during the lunch rush, staff are polite. Jain food is available, just tell them at the counter. Strictly satvik preparation.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2025-11-04"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Very clean place, staff wear caps and gloves. Very filling, one plate is enough for lunch and dinner skip, lol. Price is fair, not the cheapest but okay.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-06-24"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: go before 1 PM, the good curries finish fast.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "good",
+   "portion": "good",
+   "value": "ok",
+   "service": "good"
+  },
+  "_scenario": "valid_jain_late_night"
+ },
+ {
+  "name": "Midnight Rolls Corner",
+  "type": "restaurant",
+  "area": "Bhavani Nagar",
+  "address": "79, 4th Cross, Bhavani Nagar, Bengaluru",
+  "lat": 12.930055,
+  "lon": 77.611964,
+  "price_per_meal_min": 60.0,
+  "price_per_meal_max": 140.0,
+  "diet_tags": [
+   "egg",
+   "non_veg"
+  ],
+  "contact_whatsapp": "+91-00000-00003",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "17:00",
+    "closes": "02:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg pulao",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 140.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Filter coffee",
+    "price": 60.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 85.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 60.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 85.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Fish curry meals",
+    "price": 140.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Kerala parotta with chicken curry",
+    "price": 130.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Chicken roll",
+    "price": 75.0,
+    "diet": "non_veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Place is a bit cramped but kitchen looked reasonably clean. Great value for money, cheap and filling.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-09-08"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Very filling, one plate is enough for lunch and dinner skip, lol. Service is a bit slow at peak hours but okay. Open till late night, perfect after library hours.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-11-20"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Taste is okay, nothing special. Bread omelette is decent on most days. Got a stomach upset twice after eating here, avoid if you have a weak stomach. Lifesaver during exam week, open late after 11 PM.",
+    "rating": 2,
+    "author_kind": "senior",
+    "created_at": "2025-10-08"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. The Egg curry with chapati is average, sometimes a bit too salty. Fast service even during the lunch rush, staff are polite. Very filling, one plate is enough for lunch and dinner skip, lol. Good late-night option when hostel mess is closed.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-10-31"
+   },
+   {
+    "doc_type": "review",
+    "text": "The Egg fried rice is average, sometimes a bit too salty. Place is a bit cramped but kitchen looked reasonably clean.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-08-14"
+   },
+   {
+    "doc_type": "review",
+    "text": "They also make Jain rolls on request, no onion garlic, ask the uncle.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-04-09"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: they accept UPI, but the network inside is bad, so keep cash.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: go before 1 PM, the good curries finish fast.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "ok",
+   "portion": "good",
+   "value": "good",
+   "service": "ok"
+  },
+  "_scenario": "jain_trap_review_claims_jain"
+ },
+ {
+  "name": "Annapoorna Home Mess",
+  "type": "mess",
+  "area": "Adugodi",
+  "address": "71, 1th Cross, Adugodi, Bengaluru",
+  "lat": 12.944111,
+  "lon": 77.606448,
+  "price_per_meal_min": 55.0,
+  "price_per_meal_max": 75.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00004",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:30",
+    "closes": "22:00",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Chapati meals",
+    "price": 65.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 65.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Masala dosa",
+    "price": 55.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 2900.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Great value for money, cheap and filling. Mess plan saves a lot compared to eating outside every day.",
+    "rating": 5,
+    "author_kind": "senior",
+    "created_at": "2026-09-08"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Got a stomach upset twice after eating here, avoid if you have a weak stomach. Monthly plan is worth it if you eat both meals here regularly.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2025-10-24"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. The Veg pulao is average, sometimes a bit too salty. Menu repeats a lot in the monthly mess, gets boring by week three.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-03-06"
+   },
+   {
+    "doc_type": "review",
+    "text": "Great value for money, cheap and filling. Taste is okay, nothing special. Chapati meals is decent on most days. Portion is generous, unlimited rice and refill of sambar.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-09-25"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Very filling, one plate is enough for lunch and dinner skip, lol. Kitchen is unclean and flies everywhere, never again. Service is a bit slow at peak hours but okay. Menu repeats a lot in the monthly mess, gets boring by week three.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-07-16"
+   },
+   {
+    "doc_type": "review",
+    "text": "Great value for money, cheap and filling.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2025-06-02"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Great value for money, cheap and filling. Taste is okay, nothing special. Chapati meals is decent on most days. Service is a bit slow at peak hours but okay. Menu repeats a lot in the monthly mess, gets boring by week three.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-02-01"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: ask for the student discount if you show your ID card.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "bad",
+   "portion": "good",
+   "value": "good",
+   "service": "ok"
+  },
+  "_scenario": "cheap_bad_hygiene"
+ },
+ {
+  "name": "Gujarati Thali House",
+  "type": "restaurant",
+  "area": "Koramangala 1st Block",
+  "address": "11, 13th Cross, Koramangala 1st Block, Bengaluru",
+  "lat": 12.930188,
+  "lon": 77.623536,
+  "price_per_meal_min": 140.0,
+  "price_per_meal_max": 220.0,
+  "diet_tags": [
+   "veg_only",
+   "jain_available"
+  ],
+  "contact_whatsapp": "+91-00000-00005",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "11:30",
+    "closes": "15:30",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:00",
+    "closes": "22:30",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Masala dosa",
+    "price": 140.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Rajma chawal",
+    "price": 140.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Filter coffee",
+    "price": 140.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Jain paneer roti",
+    "price": 140.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain sandwich",
+    "price": 140.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain dal khichdi",
+    "price": 140.0,
+    "diet": "jain"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Service is a bit slow at peak hours but okay. Very clean place, staff wear caps and gloves. Great value for money, cheap and filling. As a Jain student this is one of the few places where I trust the no onion garlic food.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-10-15"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Great value for money, cheap and filling. Service is a bit slow at peak hours but okay. As a Jain student this is one of the few places where I trust the no onion garlic food.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-07-15"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Very affordable, totally worth it on a student budget. Service is a bit slow at peak hours but okay.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-08-25"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Fast service even during the lunch rush, staff are polite.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-05-13"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Flavour is on point, the Jain dal khichdi is fresh every time I go. Very filling, one plate is enough for lunch and dinner skip, lol. Very affordable, totally worth it on a student budget.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-09-01"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. The Masala dosa tastes properly home-style, not oily at all. Service is a bit slow at peak hours but okay. Very clean place, staff wear caps and gloves. As a Jain student this is one of the few places where I trust the no onion garlic food.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-11-22"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "good",
+   "portion": "good",
+   "value": "good",
+   "service": "ok"
+  },
+  "_scenario": "jain_over_budget"
+ },
+ {
+  "name": "Satvik Rasoi Tiffins",
+  "type": "tiffin",
+  "area": "Bhavani Nagar",
+  "address": "14, 8th Cross, Bhavani Nagar, Bengaluru",
+  "lat": 12.931631,
+  "lon": 77.612067,
+  "price_per_meal_min": 75.0,
+  "price_per_meal_max": 95.0,
+  "diet_tags": [
+   "veg_only",
+   "jain_available",
+   "satvik"
+  ],
+  "contact_whatsapp": "+91-00000-00006",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "14:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:30",
+    "closes": "21:15",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Filter coffee",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Idli vada",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Chapati meals",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Jain thali",
+    "price": 95.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain dal khichdi",
+    "price": 75.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain paneer roti",
+    "price": 95.0,
+    "diet": "jain"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 tiffins/day (Jain)",
+    "meals_per_day": 2,
+    "monthly_price": 3800.0,
+    "diet": "jain"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Fast service even during the lunch rush, staff are polite. Portion is generous, unlimited rice and refill of sambar.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-06-03"
+   },
+   {
+    "doc_type": "review",
+    "text": "Portion is generous, unlimited rice and refill of sambar. The Jain dal khichdi tastes properly home-style, not oily at all.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2026-01-22"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Hygiene is excellent, never had any stomach issues in a whole semester. Aunty is super friendly and remembers your order. They make a separate Jain thali with no onion, no garlic and no potato. Very reliable.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-07-05"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Very clean place, staff wear caps and gloves. Flavour is on point, the Jain dal khichdi is fresh every time I go.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-02-19"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Portion is generous, unlimited rice and refill of sambar. Fast service even during the lunch rush, staff are polite. Delicious Filter coffee, the sambar is the best around campus. They make a separate Jain thali with no onion, no garlic and no potato. Very reliable.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-02-24"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: pay monthly in cash before the 5th, they give a small discount.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "good",
+   "portion": "good",
+   "value": "ok",
+   "service": "good"
+  },
+  "_scenario": "jain_closes_before_2130"
+ },
+ {
+  "name": "Sri Lakshmi Students Mess",
+  "type": "mess",
+  "area": "Hosur Road",
+  "address": "83, 1th Cross, Hosur Road, Bengaluru",
+  "lat": 12.934897,
+  "lon": 77.60893,
+  "price_per_meal_min": 60.0,
+  "price_per_meal_max": 80.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00007",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "07:30",
+    "closes": "10:00",
+    "meal": "breakfast"
+   },
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:30",
+    "closes": "22:00",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg maggi",
+    "price": 60.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Chapati meals",
+    "price": 70.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 4200.0,
+    "diet": "veg"
+   },
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 3200.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Great value for money, cheap and filling. Really tasty Paneer butter masala with roti, reminds me of food at home.",
+    "rating": 5,
+    "author_kind": "senior",
+    "created_at": "2026-08-04"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. They hiked the price by Rs 20 this year, getting expensive for students. Taste is okay, nothing special. Paneer butter masala with roti is decent on most days. Monthly plan is worth it if you eat both meals here regularly.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-06-12"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Delicious Veg maggi, the sambar is the best around campus. Overpriced for what you get.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-12-28"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Aunty is super friendly and remembers your order.",
+    "rating": 5,
+    "author_kind": "senior",
+    "created_at": "2025-06-03"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Hygiene is okay for the price, tables could be cleaner. Aunty is super friendly and remembers your order. Monthly plan is worth it if you eat both meals here regularly.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-11-26"
+   },
+   {
+    "doc_type": "review",
+    "text": "Taste is okay, nothing special. Chapati meals is decent on most days. Place is a bit cramped but kitchen looked reasonably clean.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-07-15"
+   },
+   {
+    "doc_type": "review",
+    "text": "They hiked the monthly mess price from 3800 to 4200 this year without notice.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2026-11-16"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: pay monthly in cash before the 5th, they give a small discount.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "ok",
+   "portion": "ok",
+   "value": "bad",
+   "service": "good"
+  },
+  "_scenario": "mess_price_hike"
+ },
+ {
+  "name": "Royal Biryani Junction",
+  "type": "restaurant",
+  "area": "Dairy Circle",
+  "address": "20, 6th Cross, Dairy Circle, Bengaluru",
+  "lat": 12.937919,
+  "lon": 77.600924,
+  "price_per_meal_min": 150.0,
+  "price_per_meal_max": 280.0,
+  "diet_tags": [
+   "non_veg",
+   "egg"
+  ],
+  "contact_whatsapp": "+91-00000-00008",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "00:30",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Curd rice",
+    "price": 150.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Filter coffee",
+    "price": 150.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Masala dosa",
+    "price": 150.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 150.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 150.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 150.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Mutton biryani",
+    "price": 280.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Chicken roll",
+    "price": 150.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Fish curry meals",
+    "price": 150.0,
+    "diet": "non_veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Really tasty Mutton biryani, reminds me of food at home. Service is a bit slow at peak hours but okay. Very filling, one plate is enough for lunch and dinner skip, lol. Lifesaver during exam week, open late after 11 PM.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-02-17"
+   },
+   {
+    "doc_type": "review",
+    "text": "Kitchen is visible and spotless, they use RO filtered water. They hiked the price by Rs 20 this year, getting expensive for students.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-05-04"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. They hiked the price by Rs 20 this year, getting expensive for students.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2025-09-15"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Place is a bit cramped but kitchen looked reasonably clean. They hiked the price by Rs 20 this year, getting expensive for students.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-06-27"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Flavour is on point, the Bread omelette is fresh every time I go. Hygiene is okay for the price, tables could be cleaner.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-07-02"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Service is a bit slow at peak hours but okay. Open till late night, perfect after library hours.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-08-26"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "ok",
+   "portion": "good",
+   "value": "bad",
+   "service": "ok"
+  },
+  "_scenario": "nonveg_late_expensive"
+ },
+ {
+  "name": "Campus Corner Canteen",
+  "type": "canteen",
+  "area": "Hosur Road",
+  "address": "111, 11th Cross, Hosur Road, Bengaluru",
+  "lat": 12.935916,
+  "lon": 77.606879,
+  "price_per_meal_min": 30.0,
+  "price_per_meal_max": 70.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00009",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "08:00",
+    "closes": "18:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Masala dosa",
+    "price": 50.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Rajma chawal",
+    "price": 70.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Place is a bit cramped but kitchen looked reasonably clean. The Rajma chawal is average, sometimes a bit too salty.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-07-27"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Hygiene is okay for the price, tables could be cleaner. Very crowded between classes, go before 12:30.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-08-15"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Place is a bit cramped but kitchen looked reasonably clean. Very affordable, totally worth it on a student budget. Very crowded between classes, go before 12:30.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-08-14"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Price is fair, not the cheapest but okay. Very filling, one plate is enough for lunch and dinner skip, lol. Taste is okay, nothing special. Masala dosa is decent on most days. Quick snacks between lectures, cheap and decent.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-04-14"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Saw a cockroach near the counter, hygiene is really bad. Very filling, one plate is enough for lunch and dinner skip, lol.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-01-28"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Got a stomach upset twice after eating here, avoid if you have a weak stomach. Quick snacks between lectures, cheap and decent.",
+    "rating": 1,
+    "author_kind": "senior",
+    "created_at": "2026-09-03"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: they accept UPI, but the network inside is bad, so keep cash.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "ok",
+   "portion": "good",
+   "value": "good",
+   "service": "ok"
+  },
+  "_scenario": "cheap_daytime_only"
+ },
+ {
+  "name": "Kerala Kitchen Tiffin Service",
+  "type": "tiffin",
+  "area": "Lakkasandra",
+  "address": "21, 6th Cross, Lakkasandra, Bengaluru",
+  "lat": 12.940743,
+  "lon": 77.596946,
+  "price_per_meal_min": 70.0,
+  "price_per_meal_max": 110.0,
+  "diet_tags": [
+   "non_veg",
+   "egg"
+  ],
+  "contact_whatsapp": "+91-00000-00010",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "14:30",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:00",
+    "closes": "21:30",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Rajma chawal",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg maggi",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 75.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 70.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 80.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Chicken biryani",
+    "price": 110.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Kerala parotta with chicken curry",
+    "price": 110.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Fish curry meals",
+    "price": 110.0,
+    "diet": "non_veg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 4500.0,
+    "diet": "non_veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Great value for money, cheap and filling.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2025-09-14"
+   },
+   {
+    "doc_type": "review",
+    "text": "Delicious Kerala parotta with chicken curry, the sambar is the best around campus. Hygiene is okay for the price, tables could be cleaner. Delivery came late twice this month, otherwise food is homely.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-07-24"
+   },
+   {
+    "doc_type": "review",
+    "text": "Delicious Bread omelette, the sambar is the best around campus. Portion is generous, unlimited rice and refill of sambar. Tiffin is delivered on time to the PG, packed well in steel boxes.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2026-07-07"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Service is a bit slow at peak hours but okay. The Chicken biryani tastes properly home-style, not oily at all.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-12-02"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Portion is generous, unlimited rice and refill of sambar. Very affordable, totally worth it on a student budget.",
+    "rating": 5,
+    "author_kind": "senior",
+    "created_at": "2026-06-21"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "ok",
+   "portion": "good",
+   "value": "good",
+   "service": "ok"
+  },
+  "_scenario": "nonveg_tiffin_plan"
+ },
+ {
+  "name": "Jain Sweets & Snacks",
+  "type": "cafe",
+  "area": "BTM 1st Stage",
+  "address": "81, 17th Cross, BTM 1st Stage, Bengaluru",
+  "lat": 12.918193,
+  "lon": 77.611476,
+  "price_per_meal_min": 40.0,
+  "price_per_meal_max": 90.0,
+  "diet_tags": [
+   "veg_only",
+   "jain_available"
+  ],
+  "contact_whatsapp": "+91-00000-00011",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "09:00",
+    "closes": "23:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Idli vada",
+    "price": 40.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Rajma chawal",
+    "price": 85.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg thali",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Jain sandwich",
+    "price": 65.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain paneer roti",
+    "price": 90.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain dal khichdi",
+    "price": 65.0,
+    "diet": "jain"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Quantity is fine for one person, no refills though. Great value for money, cheap and filling.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-10-20"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. The Jain dal khichdi tastes properly home-style, not oily at all. Very affordable, totally worth it on a student budget. They make a separate Jain thali with no onion, no garlic and no potato. Very reliable.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2025-10-29"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Delicious Idli vada, the sambar is the best around campus. Very clean place, staff wear caps and gloves. Very affordable, totally worth it on a student budget. As a Jain student this is one of the few places where I trust the no onion garlic food.",
+    "rating": 5,
+    "author_kind": "senior",
+    "created_at": "2026-05-10"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Very clean place, staff wear caps and gloves. Delicious Jain sandwich, the sambar is the best around campus.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2026-02-18"
+   },
+   {
+    "doc_type": "review",
+    "text": "Kitchen is visible and spotless, they use RO filtered water. Great value for money, cheap and filling.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-10-25"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: they accept UPI, but the network inside is bad, so keep cash.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: go before 1 PM, the good curries finish fast.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "good",
+   "portion": "ok",
+   "value": "good",
+   "service": "good"
+  },
+  "_scenario": "jain_far_relax_radius"
+ },
+ {
+  "name": "Quick Bites Express",
+  "type": "cafe",
+  "area": "S.G. Palya",
+  "address": "65, 18th Cross, S.G. Palya, Bengaluru",
+  "lat": 12.93327,
+  "lon": 77.611287,
+  "price_per_meal_min": 40.0,
+  "price_per_meal_max": 100.0,
+  "diet_tags": [
+   "egg"
+  ],
+  "contact_whatsapp": "+91-00000-00012",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "10:00",
+    "closes": "23:30",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg pulao",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Curd rice",
+    "price": 45.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg thali",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 40.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 90.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 85.0,
+    "diet": "egg"
+   }
+  ],
+  "plans": [],
+  "documents": [],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "ok",
+   "portion": "ok",
+   "value": "ok",
+   "service": "ok"
+  },
+  "_scenario": "no_reviews_thin_retrieval"
+ },
+ {
+  "name": "Sri Home Tiffin",
+  "type": "tiffin",
+  "area": "S.G. Palya",
+  "address": "64, 16th Cross, S.G. Palya, Bengaluru",
+  "lat": 12.931273,
+  "lon": 77.611844,
+  "price_per_meal_min": 70.0,
+  "price_per_meal_max": 100.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00013",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:00",
+    "closes": "22:30",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg thali",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Curd rice",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 100.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 3400.0,
+    "diet": "veg"
+   },
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 3900.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Very clean place, staff wear caps and gloves. Too oily, the Paneer butter masala with roti tasted of reused oil. Delivery came late twice this month, otherwise food is homely.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-12-04"
+   },
+   {
+    "doc_type": "review",
+    "text": "The Veg thali tastes properly home-style, not oily at all. They hiked the price by Rs 20 this year, getting expensive for students.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-09-28"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. The Paneer butter masala with roti tastes properly home-style, not oily at all. Kitchen is visible and spotless, they use RO filtered water. Delivery came late twice this month, otherwise food is homely.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2026-05-14"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "good",
+   "portion": "good",
+   "value": "bad",
+   "service": "bad"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Delhi Lunchbox",
+  "type": "tiffin",
+  "area": "Adugodi",
+  "address": "29, 4th Cross, Adugodi, Bengaluru",
+  "lat": 12.942022,
+  "lon": 77.60857,
+  "price_per_meal_min": 80.0,
+  "price_per_meal_max": 110.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00014",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:00",
+    "closes": "22:30",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg pulao",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Masala dosa",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Curd rice",
+    "price": 80.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 3400.0,
+    "diet": "veg"
+   },
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 4800.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Quantity is fine for one person, no refills though. Delicious Veg pulao, the sambar is the best around campus.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-05-28"
+   },
+   {
+    "doc_type": "review",
+    "text": "Quantity is fine for one person, no refills though. Really tasty Veg pulao, reminds me of food at home. They hiked the price by Rs 20 this year, getting expensive for students. Tiffin is delivered on time to the PG, packed well in steel boxes.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-06-06"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Fast service even during the lunch rush, staff are polite. The Curd rice tastes properly home-style, not oily at all. Quantity is fine for one person, no refills though.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-06-27"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Price is fair, not the cheapest but okay. Fast service even during the lunch rush, staff are polite.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-10-17"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Great value for money, cheap and filling.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2026-05-22"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Fast service even during the lunch rush, staff are polite.",
+    "rating": 5,
+    "author_kind": "senior",
+    "created_at": "2025-11-26"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: they accept UPI, but the network inside is bad, so keep cash.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "good",
+   "portion": "ok",
+   "value": "good",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Chettinad Dhaba",
+  "type": "restaurant",
+  "area": "Koramangala 1st Block",
+  "address": "98, 6th Cross, Koramangala 1st Block, Bengaluru",
+  "lat": 12.931746,
+  "lon": 77.626051,
+  "price_per_meal_min": 80.0,
+  "price_per_meal_max": 200.0,
+  "diet_tags": [
+   "egg",
+   "non_veg"
+  ],
+  "contact_whatsapp": "+91-00000-00015",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "11:00",
+    "closes": "22:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Chapati meals",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Rajma chawal",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg thali",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 80.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 85.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 90.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Kerala parotta with chicken curry",
+    "price": 145.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Mutton biryani",
+    "price": 200.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Fish curry meals",
+    "price": 160.0,
+    "diet": "non_veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. They hiked the price by Rs 20 this year, getting expensive for students.",
+    "rating": 2,
+    "author_kind": "senior",
+    "created_at": "2025-12-04"
+   },
+   {
+    "doc_type": "review",
+    "text": "They hiked the price by Rs 20 this year, getting expensive for students. The Egg curry with chapati was bland and felt stale, like it was made in the morning.",
+    "rating": 2,
+    "author_kind": "senior",
+    "created_at": "2026-03-18"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Quantity is fine for one person, no refills though.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-09-04"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Fast service even during the lunch rush, staff are polite. Saw a cockroach near the counter, hygiene is really bad.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-02-27"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Fast service even during the lunch rush, staff are polite. They hiked the price by Rs 20 this year, getting expensive for students.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-07-21"
+   },
+   {
+    "doc_type": "review",
+    "text": "Price is fair, not the cheapest but okay. The Veg thali is average, sometimes a bit too salty.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-04-23"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Overpriced for what you get. Saw a cockroach near the counter, hygiene is really bad.",
+    "rating": 1,
+    "author_kind": "student",
+    "created_at": "2025-09-08"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Quantity is fine for one person, no refills though.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-05-02"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: ask for the student discount if you show your ID card.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "bad",
+   "portion": "ok",
+   "value": "bad",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Mangalore Kitchen",
+  "type": "restaurant",
+  "area": "Wilson Garden",
+  "address": "74, 18th Cross, Wilson Garden, Bengaluru",
+  "lat": 12.948494,
+  "lon": 77.597553,
+  "price_per_meal_min": 80.0,
+  "price_per_meal_max": 130.0,
+  "diet_tags": [
+   "egg",
+   "non_veg"
+  ],
+  "contact_whatsapp": "+91-00000-00016",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "11:00",
+    "closes": "22:30",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Rajma chawal",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Filter coffee",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 80.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 80.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 85.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Kerala parotta with chicken curry",
+    "price": 110.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Chicken roll",
+    "price": 80.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Mutton biryani",
+    "price": 130.0,
+    "diet": "non_veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Portion is generous, unlimited rice and refill of sambar. Price is fair, not the cheapest but okay.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-03-14"
+   },
+   {
+    "doc_type": "review",
+    "text": "Very clean place, staff wear caps and gloves.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2025-12-21"
+   },
+   {
+    "doc_type": "review",
+    "text": "Service is a bit slow at peak hours but okay. Taste is okay, nothing special. Egg curry with chapati is decent on most days. Price is fair, not the cheapest but okay.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-04-03"
+   },
+   {
+    "doc_type": "review",
+    "text": "Fast service even during the lunch rush, staff are polite. Price is fair, not the cheapest but okay.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2025-06-28"
+   },
+   {
+    "doc_type": "review",
+    "text": "Quantity is fine for one person, no refills though. Hygiene is excellent, never had any stomach issues in a whole semester. Staff were rude when I asked for less spice.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-09-21"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. The Egg fried rice is average, sometimes a bit too salty. Price is fair, not the cheapest but okay.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-12-30"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Price is fair, not the cheapest but okay. Fast service even during the lunch rush, staff are polite.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-02-08"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Fast service even during the lunch rush, staff are polite. Quantity is fine for one person, no refills though.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-03-08"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: go before 1 PM, the good curries finish fast.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "good",
+   "portion": "ok",
+   "value": "ok",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Malabar Biryani House",
+  "type": "restaurant",
+  "area": "Koramangala 1st Block",
+  "address": "52, 4th Cross, Koramangala 1st Block, Bengaluru",
+  "lat": 12.929567,
+  "lon": 77.626729,
+  "price_per_meal_min": 90.0,
+  "price_per_meal_max": 140.0,
+  "diet_tags": [
+   "egg",
+   "non_veg"
+  ],
+  "contact_whatsapp": "+91-00000-00017",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "11:00",
+    "closes": "01:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 110.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Idli vada",
+    "price": 90.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 90.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 90.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 90.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 90.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Mutton biryani",
+    "price": 140.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Chicken roll",
+    "price": 95.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Chicken biryani",
+    "price": 140.0,
+    "diet": "non_veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Aunty is super friendly and remembers your order. Good late-night option when hostel mess is closed.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2025-10-19"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Fast service even during the lunch rush, staff are polite.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2026-04-25"
+   },
+   {
+    "doc_type": "review",
+    "text": "The Veg pulao tastes properly home-style, not oily at all. Aunty is super friendly and remembers your order.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-12-08"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. The Egg fried rice tastes properly home-style, not oily at all. Fast service even during the lunch rush, staff are polite.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-09-24"
+   },
+   {
+    "doc_type": "review",
+    "text": "Hygiene is okay for the price, tables could be cleaner. Great value for money, cheap and filling. Good late-night option when hostel mess is closed.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-11-10"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: go before 1 PM, the good curries finish fast.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "ok",
+   "portion": "good",
+   "value": "good",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Shree Home Mess",
+  "type": "mess",
+  "area": "Bhavani Nagar",
+  "address": "58, 13th Cross, Bhavani Nagar, Bengaluru",
+  "lat": 12.930065,
+  "lon": 77.611706,
+  "price_per_meal_min": 70.0,
+  "price_per_meal_max": 120.0,
+  "diet_tags": [
+   "egg"
+  ],
+  "contact_whatsapp": "+91-00000-00018",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:30",
+    "closes": "22:00",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 120.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Chapati meals",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg thali",
+    "price": 85.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 80.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 70.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 85.0,
+    "diet": "egg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 3800.0,
+    "diet": "veg"
+   },
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 5200.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. They hiked the price by Rs 20 this year, getting expensive for students. Mess plan saves a lot compared to eating outside every day.",
+    "rating": 1,
+    "author_kind": "student",
+    "created_at": "2026-01-11"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. They hiked the price by Rs 20 this year, getting expensive for students. Very clean place, staff wear caps and gloves.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-08-23"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Staff were rude when I asked for less spice. Portion is generous, unlimited rice and refill of sambar. The Paneer butter masala with roti is average, sometimes a bit too salty.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-09-02"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Taste is okay, nothing special. Bread omelette is decent on most days. They hiked the price by Rs 20 this year, getting expensive for students. Service is a bit slow at peak hours but okay. Monthly plan is worth it if you eat both meals here regularly.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2025-08-05"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Taste is okay, nothing special. Chapati meals is decent on most days.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-08-05"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: pay monthly in cash before the 5th, they give a small discount.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "good",
+   "portion": "good",
+   "value": "bad",
+   "service": "bad"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Green Snack Corner",
+  "type": "canteen",
+  "area": "Wilson Garden",
+  "address": "53, 2th Cross, Wilson Garden, Bengaluru",
+  "lat": 12.948052,
+  "lon": 77.598158,
+  "price_per_meal_min": 40.0,
+  "price_per_meal_max": 90.0,
+  "diet_tags": [
+   "veg_only",
+   "jain_available"
+  ],
+  "contact_whatsapp": "+91-00000-00019",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "08:00",
+    "closes": "19:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg maggi",
+    "price": 40.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Idli vada",
+    "price": 45.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 90.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Jain dal khichdi",
+    "price": 75.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain paneer roti",
+    "price": 90.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain thali",
+    "price": 90.0,
+    "diet": "jain"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Aunty is super friendly and remembers your order. Great value for money, cheap and filling. Portion is generous, unlimited rice and refill of sambar.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-02-02"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Taste has gone down a lot this semester, Jain thali was disappointing. Aunty is super friendly and remembers your order. Very crowded between classes, go before 12:30.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-07-28"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Fast service even during the lunch rush, staff are polite. Very filling, one plate is enough for lunch and dinner skip, lol. As a Jain student this is one of the few places where I trust the no onion garlic food.",
+    "rating": 5,
+    "author_kind": "senior",
+    "created_at": "2026-01-13"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Portion is generous, unlimited rice and refill of sambar. Fast service even during the lunch rush, staff are polite. Delicious Jain paneer roti, the sambar is the best around campus. Very crowded between classes, go before 12:30.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-06-21"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Fast service even during the lunch rush, staff are polite. Price is fair, not the cheapest but okay. Very crowded between classes, go before 12:30.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-07-03"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Very filling, one plate is enough for lunch and dinner skip, lol. Got a stomach upset twice after eating here, avoid if you have a weak stomach. Quick snacks between lectures, cheap and decent.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-12-10"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Very affordable, totally worth it on a student budget. Hygiene is excellent, never had any stomach issues in a whole semester.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2025-12-27"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Hygiene is excellent, never had any stomach issues in a whole semester. Very filling, one plate is enough for lunch and dinner skip, lol. Fast service even during the lunch rush, staff are polite.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2025-12-26"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "good",
+   "portion": "good",
+   "value": "good",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Shree Annadhana Mess",
+  "type": "mess",
+  "area": "Koramangala 1st Block",
+  "address": "14, 4th Cross, Koramangala 1st Block, Bengaluru",
+  "lat": 12.930225,
+  "lon": 77.623997,
+  "price_per_meal_min": 80.0,
+  "price_per_meal_max": 160.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00020",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:00",
+    "closes": "22:30",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Idli vada",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg thali",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 80.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 3900.0,
+    "diet": "veg"
+   },
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 4100.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Hygiene is okay for the price, tables could be cleaner. Service is a bit slow at peak hours but okay.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-10-16"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Place is a bit cramped but kitchen looked reasonably clean. Portion is generous, unlimited rice and refill of sambar. The Idli vada tastes properly home-style, not oily at all. Menu repeats a lot in the monthly mess, gets boring by week three.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2025-11-02"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Hygiene is okay for the price, tables could be cleaner.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-10-13"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Taste is okay, nothing special. Idli vada is decent on most days.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-06-18"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: pay monthly in cash before the 5th, they give a small discount.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: ask for the student discount if you show your ID card.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "ok",
+   "portion": "good",
+   "value": "ok",
+   "service": "ok"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Delhi Bhojanalaya",
+  "type": "mess",
+  "area": "Bhavani Nagar",
+  "address": "47, 4th Cross, Bhavani Nagar, Bengaluru",
+  "lat": 12.931288,
+  "lon": 77.612067,
+  "price_per_meal_min": 60.0,
+  "price_per_meal_max": 90.0,
+  "diet_tags": [
+   "egg"
+  ],
+  "contact_whatsapp": "+91-00000-00021",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:30",
+    "closes": "22:30",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Filter coffee",
+    "price": 60.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg maggi",
+    "price": 60.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 85.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 60.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 85.0,
+    "diet": "egg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 3600.0,
+    "diet": "veg"
+   },
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 4400.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "The Bread omelette is average, sometimes a bit too salty.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-11-23"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. They hiked the price by Rs 20 this year, getting expensive for students.",
+    "rating": 2,
+    "author_kind": "senior",
+    "created_at": "2025-07-14"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Hygiene is excellent, never had any stomach issues in a whole semester. Overpriced for what you get.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-10-26"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. The Egg fried rice is average, sometimes a bit too salty. Small plate for the price, had to order a second one. Aunty is super friendly and remembers your order.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-07-25"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. They hiked the price by Rs 20 this year, getting expensive for students.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2026-05-01"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Small plate for the price, had to order a second one.",
+    "rating": 1,
+    "author_kind": "senior",
+    "created_at": "2026-06-25"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Aunty is super friendly and remembers your order. Mess plan saves a lot compared to eating outside every day.",
+    "rating": 5,
+    "author_kind": "senior",
+    "created_at": "2025-11-05"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: pay monthly in cash before the 5th, they give a small discount.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "good",
+   "portion": "bad",
+   "value": "bad",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Sri Mess",
+  "type": "mess",
+  "area": "Tavarekere",
+  "address": "57, 15th Cross, Tavarekere, Bengaluru",
+  "lat": 12.927529,
+  "lon": 77.609095,
+  "price_per_meal_min": 70.0,
+  "price_per_meal_max": 120.0,
+  "diet_tags": [
+   "egg"
+  ],
+  "contact_whatsapp": "+91-00000-00022",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:00",
+    "closes": "21:30",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Rajma chawal",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 115.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 70.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 80.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 80.0,
+    "diet": "egg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 3700.0,
+    "diet": "veg"
+   },
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 4000.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Very affordable, totally worth it on a student budget. Taste is okay, nothing special. Egg curry with chapati is decent on most days.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-10-21"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Very filling, one plate is enough for lunch and dinner skip, lol. Fast service even during the lunch rush, staff are polite. Monthly plan is worth it if you eat both meals here regularly.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2025-12-18"
+   },
+   {
+    "doc_type": "review",
+    "text": "The Egg curry with chapati is average, sometimes a bit too salty. Very clean place, staff wear caps and gloves. Very affordable, totally worth it on a student budget. Menu repeats a lot in the monthly mess, gets boring by week three.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-11-29"
+   },
+   {
+    "doc_type": "review",
+    "text": "Portion is too small, not enough for a hungry hosteller. Fast service even during the lunch rush, staff are polite. Overpriced for what you get.",
+    "rating": 2,
+    "author_kind": "senior",
+    "created_at": "2025-06-28"
+   },
+   {
+    "doc_type": "review",
+    "text": "Place is a bit cramped but kitchen looked reasonably clean. Very affordable, totally worth it on a student budget. Fast service even during the lunch rush, staff are polite. Menu repeats a lot in the monthly mess, gets boring by week three.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-11-01"
+   },
+   {
+    "doc_type": "review",
+    "text": "Aunty is super friendly and remembers your order. The Paneer butter masala with roti is average, sometimes a bit too salty. Kitchen is visible and spotless, they use RO filtered water.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-05-06"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Taste is okay, nothing special. Bread omelette is decent on most days. Fast service even during the lunch rush, staff are polite. Very affordable, totally worth it on a student budget.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-07-31"
+   },
+   {
+    "doc_type": "review",
+    "text": "The Bread omelette is average, sometimes a bit too salty.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-10-01"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "good",
+   "portion": "bad",
+   "value": "good",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Udupi Home Mess",
+  "type": "mess",
+  "area": "Dairy Circle",
+  "address": "89, 6th Cross, Dairy Circle, Bengaluru",
+  "lat": 12.938848,
+  "lon": 77.600281,
+  "price_per_meal_min": 80.0,
+  "price_per_meal_max": 130.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00023",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:00",
+    "closes": "22:30",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Masala dosa",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg thali",
+    "price": 85.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 115.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 3200.0,
+    "diet": "veg"
+   },
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 5000.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Very slow service, waited 40 minutes during lunch break. Kitchen is unclean and flies everywhere, never again. Menu repeats a lot in the monthly mess, gets boring by week three.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2025-06-30"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Very affordable, totally worth it on a student budget. Aunty is super friendly and remembers your order. Menu repeats a lot in the monthly mess, gets boring by week three.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-12-19"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. The Paneer butter masala with roti is average, sometimes a bit too salty. Quantity is fine for one person, no refills though. Price is fair, not the cheapest but okay. Menu repeats a lot in the monthly mess, gets boring by week three.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-08-26"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Quantity is fine for one person, no refills though. The Veg thali is average, sometimes a bit too salty.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-12-08"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: they accept UPI, but the network inside is bad, so keep cash.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "bad",
+   "portion": "ok",
+   "value": "good",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Sri Meals",
+  "type": "restaurant",
+  "area": "Hosur Road",
+  "address": "42, 10th Cross, Hosur Road, Bengaluru",
+  "lat": 12.935198,
+  "lon": 77.608463,
+  "price_per_meal_min": 90.0,
+  "price_per_meal_max": 120.0,
+  "diet_tags": [
+   "egg",
+   "non_veg"
+  ],
+  "contact_whatsapp": "+91-00000-00024",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "00:30",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Idli vada",
+    "price": 90.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Filter coffee",
+    "price": 90.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 120.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 90.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 90.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 90.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Kerala parotta with chicken curry",
+    "price": 120.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Mutton biryani",
+    "price": 120.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Chicken roll",
+    "price": 90.0,
+    "diet": "non_veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Flavour is on point, the Egg fried rice is fresh every time I go. Staff were rude when I asked for less spice.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-11-06"
+   },
+   {
+    "doc_type": "review",
+    "text": "Very slow service, waited 40 minutes during lunch break.",
+    "rating": 1,
+    "author_kind": "senior",
+    "created_at": "2026-08-26"
+   },
+   {
+    "doc_type": "review",
+    "text": "Very affordable, totally worth it on a student budget. The Mutton biryani tastes properly home-style, not oily at all. Lifesaver during exam week, open late after 11 PM.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-01-29"
+   },
+   {
+    "doc_type": "review",
+    "text": "Very slow service, waited 40 minutes during lunch break. Quantity is fine for one person, no refills though.",
+    "rating": 2,
+    "author_kind": "senior",
+    "created_at": "2026-03-15"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: they accept UPI, but the network inside is bad, so keep cash.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: ask for the student discount if you show your ID card.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "good",
+   "portion": "ok",
+   "value": "good",
+   "service": "bad"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Annapurna Kitchen",
+  "type": "restaurant",
+  "area": "Tavarekere",
+  "address": "111, 14th Cross, Tavarekere, Bengaluru",
+  "lat": 12.928242,
+  "lon": 77.606662,
+  "price_per_meal_min": 110.0,
+  "price_per_meal_max": 160.0,
+  "diet_tags": [
+   "egg",
+   "non_veg"
+  ],
+  "contact_whatsapp": "+91-00000-00025",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "11:00",
+    "closes": "22:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg maggi",
+    "price": 110.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Masala dosa",
+    "price": 110.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Idli vada",
+    "price": 110.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 110.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 110.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 110.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Kerala parotta with chicken curry",
+    "price": 135.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Mutton biryani",
+    "price": 160.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Chicken biryani",
+    "price": 155.0,
+    "diet": "non_veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Flavour is on point, the Mutton biryani is fresh every time I go. Service is a bit slow at peak hours but okay. Hygiene is okay for the price, tables could be cleaner.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-06-02"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Service is a bit slow at peak hours but okay.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-03-18"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Service is a bit slow at peak hours but okay. Kitchen is unclean and flies everywhere, never again.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2026-08-26"
+   },
+   {
+    "doc_type": "review",
+    "text": "Flavour is on point, the Idli vada is fresh every time I go. Price is fair, not the cheapest but okay. Service is a bit slow at peak hours but okay.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-11-17"
+   },
+   {
+    "doc_type": "review",
+    "text": "Price is fair, not the cheapest but okay.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-09-06"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Got a stomach upset twice after eating here, avoid if you have a weak stomach.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2025-06-09"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: go before 1 PM, the good curries finish fast.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "ok",
+   "portion": "ok",
+   "value": "ok",
+   "service": "ok"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Sri Cafe",
+  "type": "cafe",
+  "area": "Wilson Garden",
+  "address": "50, 14th Cross, Wilson Garden, Bengaluru",
+  "lat": 12.949199,
+  "lon": 77.59742,
+  "price_per_meal_min": 70.0,
+  "price_per_meal_max": 100.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00026",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "10:00",
+    "closes": "23:30",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Chapati meals",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Curd rice",
+    "price": 70.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Masala dosa",
+    "price": 70.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Hygiene is okay for the price, tables could be cleaner. Price is fair, not the cheapest but okay.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-01-05"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Very affordable, totally worth it on a student budget. Service is a bit slow at peak hours but okay.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-02-09"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Flavour is on point, the Masala dosa is fresh every time I go. Found a hair in my food and the plates smell of soap. Dirty place.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-07-07"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Really tasty Curd rice, reminds me of food at home. Hygiene is okay for the price, tables could be cleaner.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-04-21"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "ok",
+   "portion": "good",
+   "value": "ok",
+   "service": "ok"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Shree Coffee House",
+  "type": "cafe",
+  "area": "Tavarekere",
+  "address": "34, 3th Cross, Tavarekere, Bengaluru",
+  "lat": 12.928515,
+  "lon": 77.608159,
+  "price_per_meal_min": 50.0,
+  "price_per_meal_max": 80.0,
+  "diet_tags": [
+   "egg",
+   "non_veg"
+  ],
+  "contact_whatsapp": "+91-00000-00027",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "22:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Rajma chawal",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Masala dosa",
+    "price": 50.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg thali",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 80.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 80.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 50.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Kerala parotta with chicken curry",
+    "price": 80.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Chicken biryani",
+    "price": 80.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Chicken roll",
+    "price": 80.0,
+    "diet": "non_veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Delicious Masala dosa, the sambar is the best around campus. Very clean place, staff wear caps and gloves.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-08-19"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Price is fair, not the cheapest but okay.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-10-19"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Hygiene is excellent, never had any stomach issues in a whole semester.",
+    "rating": 5,
+    "author_kind": "senior",
+    "created_at": "2026-02-21"
+   },
+   {
+    "doc_type": "review",
+    "text": "Quantity is fine for one person, no refills though. Kitchen is visible and spotless, they use RO filtered water.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-11-19"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "good",
+   "portion": "ok",
+   "value": "ok",
+   "service": "ok"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Malabar Cafe",
+  "type": "cafe",
+  "area": "Lakkasandra",
+  "address": "1, 14th Cross, Lakkasandra, Bengaluru",
+  "lat": 12.941986,
+  "lon": 77.598539,
+  "price_per_meal_min": 50.0,
+  "price_per_meal_max": 170.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00028",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "11:00",
+    "closes": "01:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg thali",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Rajma chawal",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Idli vada",
+    "price": 50.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Hygiene is okay for the price, tables could be cleaner. Open till late night, perfect after library hours.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-12-01"
+   },
+   {
+    "doc_type": "review",
+    "text": "Service is a bit slow at peak hours but okay. Open till late night, perfect after library hours.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-03-05"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Staff were rude when I asked for less spice. Good late-night option when hostel mess is closed.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2025-08-10"
+   },
+   {
+    "doc_type": "review",
+    "text": "Portion is generous, unlimited rice and refill of sambar. Service is a bit slow at peak hours but okay. Place is a bit cramped but kitchen looked reasonably clean.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-02-07"
+   }
+  ],
+  "_profile": {
+   "taste": "bad",
+   "hygiene": "ok",
+   "portion": "good",
+   "value": "good",
+   "service": "ok"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Andhra Cafe",
+  "type": "cafe",
+  "area": "Bhavani Nagar",
+  "address": "46, 7th Cross, Bhavani Nagar, Bengaluru",
+  "lat": 12.929486,
+  "lon": 77.61315,
+  "price_per_meal_min": 50.0,
+  "price_per_meal_max": 80.0,
+  "diet_tags": [
+   "egg",
+   "non_veg"
+  ],
+  "contact_whatsapp": "+91-00000-00029",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "23:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg thali",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Filter coffee",
+    "price": 50.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 80.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 80.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 50.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Chicken biryani",
+    "price": 80.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Fish curry meals",
+    "price": 80.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Chicken roll",
+    "price": 80.0,
+    "diet": "non_veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Portion is generous, unlimited rice and refill of sambar. Overpriced for what you get. Aunty is super friendly and remembers your order.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-07-08"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Portion is generous, unlimited rice and refill of sambar. Very affordable, totally worth it on a student budget.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-09-21"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Very affordable, totally worth it on a student budget. Flavour is on point, the Paneer butter masala with roti is fresh every time I go.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-04-08"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Got a stomach upset twice after eating here, avoid if you have a weak stomach.",
+    "rating": 1,
+    "author_kind": "student",
+    "created_at": "2026-04-03"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Got a stomach upset twice after eating here, avoid if you have a weak stomach. Really tasty Paneer butter masala with roti, reminds me of food at home.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-10-12"
+   },
+   {
+    "doc_type": "review",
+    "text": "Very affordable, totally worth it on a student budget. Portion is generous, unlimited rice and refill of sambar.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2026-08-29"
+   },
+   {
+    "doc_type": "review",
+    "text": "Taste is okay, nothing special. Filter coffee is decent on most days. Very filling, one plate is enough for lunch and dinner skip, lol.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-08-11"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "bad",
+   "portion": "good",
+   "value": "good",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Chettinad Kitchen",
+  "type": "restaurant",
+  "area": "BTM 1st Stage",
+  "address": "14, 16th Cross, BTM 1st Stage, Bengaluru",
+  "lat": 12.91847,
+  "lon": 77.60969,
+  "price_per_meal_min": 90.0,
+  "price_per_meal_max": 120.0,
+  "diet_tags": [
+   "veg_only",
+   "jain_available"
+  ],
+  "contact_whatsapp": "+91-00000-00030",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "11:00",
+    "closes": "23:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Rajma chawal",
+    "price": 90.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Idli vada",
+    "price": 90.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg thali",
+    "price": 90.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Jain sandwich",
+    "price": 90.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain dal khichdi",
+    "price": 90.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain paneer roti",
+    "price": 100.0,
+    "diet": "jain"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Aunty is super friendly and remembers your order. Found a hair in my food and the plates smell of soap. Dirty place.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-10-28"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Overpriced for what you get. Quantity is fine for one person, no refills though.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2026-01-25"
+   },
+   {
+    "doc_type": "review",
+    "text": "Taste has gone down a lot this semester, Jain paneer roti was disappointing. Hygiene is excellent, never had any stomach issues in a whole semester. They make a separate Jain thali with no onion, no garlic and no potato. Very reliable.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-04-22"
+   },
+   {
+    "doc_type": "review",
+    "text": "Aunty is super friendly and remembers your order. Too oily, the Jain dal khichdi tasted of reused oil. As a Jain student this is one of the few places where I trust the no onion garlic food.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-01-25"
+   },
+   {
+    "doc_type": "review",
+    "text": "Taste has gone down a lot this semester, Idli vada was disappointing. Price is fair, not the cheapest but okay. As a Jain student this is one of the few places where I trust the no onion garlic food.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2025-10-24"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Fast service even during the lunch rush, staff are polite.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-05-11"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Quantity is fine for one person, no refills though. Found a hair in my food and the plates smell of soap. Dirty place.",
+    "rating": 2,
+    "author_kind": "senior",
+    "created_at": "2026-06-01"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Fast service even during the lunch rush, staff are polite. Hygiene is excellent, never had any stomach issues in a whole semester. Jain food is available, just tell them at the counter. Strictly satvik preparation.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-04-22"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: ask for the student discount if you show your ID card.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: they accept UPI, but the network inside is bad, so keep cash.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "bad",
+   "hygiene": "bad",
+   "portion": "ok",
+   "value": "ok",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Hotel Food Court",
+  "type": "canteen",
+  "area": "Tavarekere",
+  "address": "31, 4th Cross, Tavarekere, Bengaluru",
+  "lat": 12.927706,
+  "lon": 77.608383,
+  "price_per_meal_min": 50.0,
+  "price_per_meal_max": 170.0,
+  "diet_tags": [
+   "veg_only",
+   "jain_available"
+  ],
+  "contact_whatsapp": "+91-00000-00031",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "08:00",
+    "closes": "18:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Chapati meals",
+    "price": 65.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 145.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg maggi",
+    "price": 50.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Jain paneer roti",
+    "price": 100.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain dal khichdi",
+    "price": 65.0,
+    "diet": "jain"
+   },
+   {
+    "name": "Jain thali",
+    "price": 85.0,
+    "diet": "jain"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Delicious Paneer butter masala with roti, the sambar is the best around campus. Fast service even during the lunch rush, staff are polite. Very crowded between classes, go before 12:30.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-01-17"
+   },
+   {
+    "doc_type": "review",
+    "text": "They hiked the price by Rs 20 this year, getting expensive for students. The Veg maggi tastes properly home-style, not oily at all. Very crowded between classes, go before 12:30.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-09-04"
+   },
+   {
+    "doc_type": "review",
+    "text": "Staff were rude when I asked for less spice. Overpriced for what you get. As a Jain student this is one of the few places where I trust the no onion garlic food.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2026-02-27"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: for Jain food, inform them by 7 PM so they prepare the dinner separately.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "ok",
+   "portion": "bad",
+   "value": "bad",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Udupi Home Tiffin",
+  "type": "tiffin",
+  "area": "Wilson Garden",
+  "address": "40, 9th Cross, Wilson Garden, Bengaluru",
+  "lat": 12.946879,
+  "lon": 77.597758,
+  "price_per_meal_min": 80.0,
+  "price_per_meal_max": 110.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00032",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:00",
+    "closes": "22:00",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Rajma chawal",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Idli vada",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg thali",
+    "price": 80.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 3200.0,
+    "diet": "veg"
+   },
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 4300.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Hygiene is okay for the price, tables could be cleaner. Too oily, the Idli vada tasted of reused oil. They hiked the price by Rs 20 this year, getting expensive for students.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2026-06-26"
+   },
+   {
+    "doc_type": "review",
+    "text": "Place is a bit cramped but kitchen looked reasonably clean. They hiked the price by Rs 20 this year, getting expensive for students. Tiffin is delivered on time to the PG, packed well in steel boxes.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2026-07-29"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Fast service even during the lunch rush, staff are polite. Too oily, the Veg thali tasted of reused oil.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-07-10"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Aunty is super friendly and remembers your order.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-01-03"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Kitchen is unclean and flies everywhere, never again. Taste has gone down a lot this semester, Rajma chawal was disappointing.",
+    "rating": 1,
+    "author_kind": "senior",
+    "created_at": "2025-08-08"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. They hiked the price by Rs 20 this year, getting expensive for students.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2026-11-18"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Taste has gone down a lot this semester, Rajma chawal was disappointing. Overpriced for what you get. Fast service even during the lunch rush, staff are polite. Delivery came late twice this month, otherwise food is homely.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-07-09"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Small plate for the price, had to order a second one. They hiked the price by Rs 20 this year, getting expensive for students. Delivery came late twice this month, otherwise food is homely.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2025-06-21"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "bad",
+   "hygiene": "ok",
+   "portion": "bad",
+   "value": "bad",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Amma's Snack Corner",
+  "type": "canteen",
+  "area": "Tavarekere",
+  "address": "61, 5th Cross, Tavarekere, Bengaluru",
+  "lat": 12.930234,
+  "lon": 77.60879,
+  "price_per_meal_min": 40.0,
+  "price_per_meal_max": 120.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00033",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "08:00",
+    "closes": "17:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Masala dosa",
+    "price": 45.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Chapati meals",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Idli vada",
+    "price": 45.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Quantity is fine for one person, no refills though. Price is fair, not the cheapest but okay.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-07-28"
+   },
+   {
+    "doc_type": "review",
+    "text": "The Idli vada was bland and felt stale, like it was made in the morning. Quantity is fine for one person, no refills though. Very crowded between classes, go before 12:30.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-07-04"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Too oily, the Idli vada tasted of reused oil. Quantity is fine for one person, no refills though. Price is fair, not the cheapest but okay. Quick snacks between lectures, cheap and decent.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-05-19"
+   },
+   {
+    "doc_type": "review",
+    "text": "Been coming here since first year. Portion is generous, unlimited rice and refill of sambar. The Masala dosa was bland and felt stale, like it was made in the morning.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-07-25"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: go before 1 PM, the good curries finish fast.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: they accept UPI, but the network inside is bad, so keep cash.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "bad",
+   "hygiene": "good",
+   "portion": "ok",
+   "value": "ok",
+   "service": "bad"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Hotel Snack Corner",
+  "type": "canteen",
+  "area": "S.G. Palya",
+  "address": "7, 5th Cross, S.G. Palya, Bengaluru",
+  "lat": 12.933531,
+  "lon": 77.610864,
+  "price_per_meal_min": 50.0,
+  "price_per_meal_max": 170.0,
+  "diet_tags": [
+   "egg",
+   "non_veg"
+  ],
+  "contact_whatsapp": "+91-00000-00034",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "08:00",
+    "closes": "18:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg thali",
+    "price": 85.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Chapati meals",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 50.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 95.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 90.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Fish curry meals",
+    "price": 145.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Kerala parotta with chicken curry",
+    "price": 145.0,
+    "diet": "non_veg"
+   },
+   {
+    "name": "Mutton biryani",
+    "price": 170.0,
+    "diet": "non_veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Flavour is on point, the Mutton biryani is fresh every time I go.",
+    "rating": 5,
+    "author_kind": "student",
+    "created_at": "2025-09-19"
+   },
+   {
+    "doc_type": "review",
+    "text": "Flavour is on point, the Egg curry with chapati is fresh every time I go. Quantity is fine for one person, no refills though. Kitchen is visible and spotless, they use RO filtered water.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2025-06-27"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Quantity is fine for one person, no refills though. Aunty is super friendly and remembers your order. Place is a bit cramped but kitchen looked reasonably clean.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2025-12-03"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Really tasty Egg fried rice, reminds me of food at home. Very affordable, totally worth it on a student budget. Quick snacks between lectures, cheap and decent.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-06-16"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Fast service even during the lunch rush, staff are polite. Quantity is fine for one person, no refills though.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-06-26"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: pay monthly in cash before the 5th, they give a small discount.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "ok",
+   "portion": "ok",
+   "value": "good",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Mangalore Food Court",
+  "type": "canteen",
+  "area": "S.G. Palya",
+  "address": "27, 1th Cross, S.G. Palya, Bengaluru",
+  "lat": 12.931695,
+  "lon": 77.609421,
+  "price_per_meal_min": 60.0,
+  "price_per_meal_max": 180.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00035",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "08:00",
+    "closes": "19:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Curd rice",
+    "price": 60.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Rajma chawal",
+    "price": 85.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Idli vada",
+    "price": 60.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Quantity is fine for one person, no refills though. Kitchen is visible and spotless, they use RO filtered water. They hiked the price by Rs 20 this year, getting expensive for students. Quick snacks between lectures, cheap and decent.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-08-14"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Price is fair, not the cheapest but okay. Really tasty Curd rice, reminds me of food at home. Aunty is super friendly and remembers your order.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-09-14"
+   },
+   {
+    "doc_type": "review",
+    "text": "Fast service even during the lunch rush, staff are polite. Very filling, one plate is enough for lunch and dinner skip, lol. Really tasty Rajma chawal, reminds me of food at home.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-11-16"
+   },
+   {
+    "doc_type": "review",
+    "text": "Really tasty Idli vada, reminds me of food at home. Got a stomach upset twice after eating here, avoid if you have a weak stomach. Aunty is super friendly and remembers your order.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-07-20"
+   },
+   {
+    "doc_type": "review",
+    "text": "The Idli vada tastes properly home-style, not oily at all. Quick snacks between lectures, cheap and decent.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-02-14"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: ask for the student discount if you show your ID card.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "good",
+   "hygiene": "good",
+   "portion": "good",
+   "value": "bad",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "New Lunchbox",
+  "type": "tiffin",
+  "area": "Tavarekere",
+  "address": "24, 4th Cross, Tavarekere, Bengaluru",
+  "lat": 12.928284,
+  "lon": 77.608082,
+  "price_per_meal_min": 80.0,
+  "price_per_meal_max": 160.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00036",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:00",
+    "closes": "22:00",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg maggi",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Idli vada",
+    "price": 80.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 3100.0,
+    "diet": "veg"
+   },
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 4500.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Quantity is fine for one person, no refills though.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-12-24"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Price is fair, not the cheapest but okay. Quantity is fine for one person, no refills though. Tiffin is delivered on time to the PG, packed well in steel boxes.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-10-19"
+   },
+   {
+    "doc_type": "review",
+    "text": "The Idli vada is average, sometimes a bit too salty. Fast service even during the lunch rush, staff are polite.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-07-11"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Quantity is fine for one person, no refills though. Aunty is super friendly and remembers your order. Delivery came late twice this month, otherwise food is homely.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-09-04"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "bad",
+   "portion": "ok",
+   "value": "bad",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Punjabi Chai Point",
+  "type": "cafe",
+  "area": "Hosur Road",
+  "address": "15, 4th Cross, Hosur Road, Bengaluru",
+  "lat": 12.934643,
+  "lon": 77.610164,
+  "price_per_meal_min": 50.0,
+  "price_per_meal_max": 100.0,
+  "diet_tags": [
+   "egg"
+  ],
+  "contact_whatsapp": "+91-00000-00037",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "11:00",
+    "closes": "22:30",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Veg pulao",
+    "price": 75.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Curd rice",
+    "price": 50.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Rajma chawal",
+    "price": 85.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 100.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 50.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 75.0,
+    "diet": "egg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Fast service even during the lunch rush, staff are polite. Overpriced for what you get. Taste is okay, nothing special. Egg fried rice is decent on most days.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-02-23"
+   },
+   {
+    "doc_type": "review",
+    "text": "Taste is okay, nothing special. Egg fried rice is decent on most days. Kitchen is visible and spotless, they use RO filtered water.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-06-30"
+   },
+   {
+    "doc_type": "review",
+    "text": "Aunty is super friendly and remembers your order. The Curd rice is average, sometimes a bit too salty.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-04-25"
+   },
+   {
+    "doc_type": "review",
+    "text": "Very filling, one plate is enough for lunch and dinner skip, lol. Aunty is super friendly and remembers your order.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-09-02"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Price is fair, not the cheapest but okay.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-07-19"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. The Bread omelette is average, sometimes a bit too salty. Fast service even during the lunch rush, staff are polite. Price is fair, not the cheapest but okay.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2026-09-28"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: Sunday menu is the best, special items only that day.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: pay monthly in cash before the 5th, they give a small discount.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "good",
+   "portion": "good",
+   "value": "ok",
+   "service": "good"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Chettinad Grand",
+  "type": "restaurant",
+  "area": "Dairy Circle",
+  "address": "7, 2th Cross, Dairy Circle, Bengaluru",
+  "lat": 12.940434,
+  "lon": 77.599998,
+  "price_per_meal_min": 90.0,
+  "price_per_meal_max": 140.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00038",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "10:00",
+    "closes": "01:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 130.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Filter coffee",
+    "price": 90.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 90.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Price is fair, not the cheapest but okay. Kitchen is visible and spotless, they use RO filtered water. Open till late night, perfect after library hours.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-05-13"
+   },
+   {
+    "doc_type": "review",
+    "text": "Price is fair, not the cheapest but okay.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2025-10-16"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. The Veg pulao is average, sometimes a bit too salty. Staff were rude when I asked for less spice. Quantity is fine for one person, no refills though. Good late-night option when hostel mess is closed.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-10-30"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Price is fair, not the cheapest but okay. Kitchen is visible and spotless, they use RO filtered water. Very slow service, waited 40 minutes during lunch break.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-01-09"
+   },
+   {
+    "doc_type": "review",
+    "text": "Hygiene is excellent, never had any stomach issues in a whole semester. Quantity is fine for one person, no refills though.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2025-09-27"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Very slow service, waited 40 minutes during lunch break. Price is fair, not the cheapest but okay.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2026-06-26"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "good",
+   "portion": "ok",
+   "value": "ok",
+   "service": "bad"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Chettinad Home Tiffin",
+  "type": "tiffin",
+  "area": "Tavarekere",
+  "address": "63, 2th Cross, Tavarekere, Bengaluru",
+  "lat": 12.92792,
+  "lon": 77.608401,
+  "price_per_meal_min": 60.0,
+  "price_per_meal_max": 140.0,
+  "diet_tags": [
+   "egg"
+  ],
+  "contact_whatsapp": "+91-00000-00039",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "15:00",
+    "meal": "lunch"
+   },
+   {
+    "opens": "19:00",
+    "closes": "22:30",
+    "meal": "dinner"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Idli vada",
+    "price": 60.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg pulao",
+    "price": 60.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg maggi",
+    "price": 60.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Egg fried rice",
+    "price": 100.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Bread omelette",
+    "price": 60.0,
+    "diet": "egg"
+   },
+   {
+    "name": "Egg curry with chapati",
+    "price": 95.0,
+    "diet": "egg"
+   }
+  ],
+  "plans": [
+   {
+    "name": "2 meals/day",
+    "meals_per_day": 2,
+    "monthly_price": 3200.0,
+    "diet": "veg"
+   },
+   {
+    "name": "3 meals/day",
+    "meals_per_day": 3,
+    "monthly_price": 3900.0,
+    "diet": "veg"
+   }
+  ],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Service is a bit slow at peak hours but okay. Price is fair, not the cheapest but okay. Delivery came late twice this month, otherwise food is homely.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-06-14"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Place is a bit cramped but kitchen looked reasonably clean. Price is fair, not the cheapest but okay.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-08-16"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Place is a bit cramped but kitchen looked reasonably clean. Taste is okay, nothing special. Veg maggi is decent on most days.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-11-05"
+   },
+   {
+    "doc_type": "review",
+    "text": "Service is a bit slow at peak hours but okay. Taste has gone down a lot this semester, Veg maggi was disappointing. Delivery came late twice this month, otherwise food is homely.",
+    "rating": 2,
+    "author_kind": "student",
+    "created_at": "2026-11-16"
+   },
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Service is a bit slow at peak hours but okay. Tiffin is delivered on time to the PG, packed well in steel boxes.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-06-05"
+   },
+   {
+    "doc_type": "review",
+    "text": "Ordered on a Sunday. Hygiene is okay for the price, tables could be cleaner. Price is fair, not the cheapest but okay.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-02-05"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Quantity is fine for one person, no refills though. Delivery came late twice this month, otherwise food is homely.",
+    "rating": 3,
+    "author_kind": "senior",
+    "created_at": "2026-06-19"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: they accept UPI, but the network inside is bad, so keep cash.",
+    "author_kind": "senior"
+   },
+   {
+    "doc_type": "tip",
+    "text": "Senior tip: pay monthly in cash before the 5th, they give a small discount.",
+    "author_kind": "senior"
+   }
+  ],
+  "_profile": {
+   "taste": "bad",
+   "hygiene": "ok",
+   "portion": "ok",
+   "value": "ok",
+   "service": "ok"
+  },
+  "_scenario": "random"
+ },
+ {
+  "name": "Malabar Chai Point",
+  "type": "cafe",
+  "area": "Hosur Road",
+  "address": "96, 12th Cross, Hosur Road, Bengaluru",
+  "lat": 12.934267,
+  "lon": 77.609046,
+  "price_per_meal_min": 80.0,
+  "price_per_meal_max": 110.0,
+  "diet_tags": [
+   "veg_only"
+  ],
+  "contact_whatsapp": "+91-00000-00040",
+  "synthetic": true,
+  "source": "seed",
+  "hours": [
+   {
+    "opens": "12:00",
+    "closes": "23:00",
+    "meal": "all"
+   }
+  ],
+  "menu": [
+   {
+    "name": "Paneer butter masala with roti",
+    "price": 110.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Veg maggi",
+    "price": 80.0,
+    "diet": "veg"
+   },
+   {
+    "name": "Masala dosa",
+    "price": 80.0,
+    "diet": "veg"
+   }
+  ],
+  "plans": [],
+  "documents": [
+   {
+    "doc_type": "review",
+    "text": "Went here with my hostel friends. Taste is okay, nothing special. Masala dosa is decent on most days.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2025-12-28"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Taste is okay, nothing special. Paneer butter masala with roti is decent on most days. Very clean place, staff wear caps and gloves. Fast service even during the lunch rush, staff are polite.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-07-20"
+   },
+   {
+    "doc_type": "review",
+    "text": "Portion is generous, unlimited rice and refill of sambar. Taste is okay, nothing special. Veg maggi is decent on most days. Hygiene is okay for the price, tables could be cleaner.",
+    "rating": 4,
+    "author_kind": "student",
+    "created_at": "2025-08-28"
+   },
+   {
+    "doc_type": "review",
+    "text": "Tried it after a senior suggested it. Price is fair, not the cheapest but okay. Aunty is super friendly and remembers your order.",
+    "rating": 4,
+    "author_kind": "senior",
+    "created_at": "2026-03-30"
+   },
+   {
+    "doc_type": "review",
+    "text": "Portion is generous, unlimited rice and refill of sambar. Very slow service, waited 40 minutes during lunch break.",
+    "rating": 3,
+    "author_kind": "student",
+    "created_at": "2026-04-09"
+   }
+  ],
+  "_profile": {
+   "taste": "ok",
+   "hygiene": "ok",
+   "portion": "good",
+   "value": "ok",
+   "service": "bad"
+  },
+  "_scenario": "random"
+ }
+]

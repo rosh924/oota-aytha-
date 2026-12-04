@@ -1,0 +1,3 @@
+# Optional menu OCR. Large download (CPU torch). Install with:
+#   python -m pip install -r requirements-ocr.txt -c constraints-windows.txt
+easyocr>=1.7

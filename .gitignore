@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+# runtime data is rebuilt by the scripts; the OpenStreetMap snapshot is kept so setup works offline
+data/*
+!data/osm/
+logs/
+.pytest_cache/
